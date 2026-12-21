@@ -48,5 +48,5 @@ spec:
             backend:
               service:
                 name: playground
-#                 port:
-#                   number: 8888
+                port:
+                  number: 8888
